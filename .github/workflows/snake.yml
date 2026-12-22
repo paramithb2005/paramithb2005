@@ -21,13 +21,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Generate purple contribution animations
+      - name: Generate amber animations
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake-dark.svg?palette=github-dark&color_snake=#c4b5fd&color_dots=#201a31,#39305a,#62509b,#8b72d0,#c4b5fd
-            dist/snake-light.svg?palette=github-light&color_snake=#7045bc&color_dots=#ebe6f7,#d5c8f0,#b29ae2,#9675d1,#7045bc
+            dist/snake-dark.svg?palette=github-dark&color_snake=#ffb36a&color_dots=#171829,#473141,#884331,#d46b37,#ffcf91
+            dist/snake-light.svg?palette=github-light&color_snake=#913510&color_dots=#f7f1eb,#ffdbb3,#ffa957,#d56722,#913510
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
